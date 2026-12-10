@@ -675,6 +675,7 @@ a {
 }
 
 .product-card__body {
+  display: block;
   padding: 14px 2px 0;
 }
 
@@ -688,16 +689,24 @@ a {
 }
 
 .product-card__title {
+  display: block;
   margin: 0 0 5px;
   font: 19px/1.3 var(--serif);
   font-weight: 400;
 }
 
 .product-card__price {
-  margin: 0 0 12px;
-  color: #514136;
-  font-size: 13px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 31px;
+  padding: 4px 10px;
+  margin: 6px 0 12px;
+  border-left: 2px solid var(--sand);
+  background: #f1ece3;
+  color: var(--brown-dark);
+  font-size: 15px;
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
 }
 
 .product-card__add {
@@ -769,6 +778,102 @@ a {
   aspect-ratio: 1 / 1;
   object-fit: cover;
   border-radius: 50%;
+}
+
+.contact-section {
+  padding: clamp(52px, 7vw, 78px) 20px clamp(64px, 8vw, 92px);
+  background: #fff;
+}
+
+.contact-section__inner {
+  width: min(100%, 640px);
+  margin-inline: auto;
+}
+
+.contact-section h2 {
+  margin: 0;
+  color: #171512;
+  font: clamp(36px, 5vw, 46px)/1.15 var(--serif);
+  font-weight: 400;
+  letter-spacing: -0.035em;
+  text-align: center;
+}
+
+.contact-section__intro {
+  margin: 15px 0 39px;
+  color: #817c77;
+  font-size: 14px;
+  line-height: 1.8;
+  text-align: center;
+}
+
+.contact-form {
+  display: grid;
+  gap: 18px;
+}
+
+.contact-field {
+  display: grid;
+  gap: 8px;
+}
+
+.contact-field label {
+  color: #302d29;
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.075em;
+  text-transform: uppercase;
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+  width: 100%;
+  min-height: 52px;
+  padding: 12px 15px;
+  border: 1px solid #dedede;
+  border-radius: 0;
+  background: #fff;
+  color: #302d29;
+  font-size: 14px;
+}
+
+.contact-field textarea {
+  min-height: 144px;
+  resize: vertical;
+}
+
+.contact-field input::placeholder,
+.contact-field textarea::placeholder {
+  color: #88837e;
+  opacity: 1;
+}
+
+.contact-field input:focus,
+.contact-field select:focus,
+.contact-field textarea:focus {
+  outline: 2px solid #c9b18b;
+  outline-offset: 1px;
+}
+
+.contact-form .button {
+  min-height: 54px;
+  margin-top: 2px;
+  background: #292823;
+  border-color: #292823;
+  letter-spacing: 0.13em;
+}
+
+.contact-form .button:hover:not(:disabled) {
+  background: #46433d;
+  border-color: #46433d;
+}
+
+.contact-form__status {
+  margin: -8px 0 0;
+  color: #817c77;
+  font-size: 12px;
+  text-align: center;
 }
 
 .site-footer {
@@ -1108,10 +1213,17 @@ a {
 }
 
 .product-modal__price {
-  margin: 0 0 17px;
-  color: var(--brown);
-  font-size: 17px;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 7px 15px;
+  margin: 0 0 20px;
+  border-left: 3px solid var(--sand);
+  background: #f1ece3;
+  color: var(--brown-dark);
+  font: 25px/1.2 var(--serif);
   font-weight: 700;
+  font-variant-numeric: tabular-nums;
 }
 
 .product-modal__desc,
@@ -1439,6 +1551,14 @@ a {
 
   .about__image img {
     width: min(70%, 280px);
+  }
+
+  .contact-section {
+    padding-inline: 22px;
+  }
+
+  .contact-section__intro {
+    margin-bottom: 30px;
   }
 
   .site-footer {

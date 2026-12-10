@@ -256,6 +256,12 @@ function setupEventListeners() {
     }, 350);
   });
 
+  document.getElementById("contact-form").addEventListener("submit", (event) => {
+    event.preventDefault();
+    document.getElementById("contact-form-status").textContent =
+      "Your message wasn't sent because this preview form isn't connected to customer service yet.";
+  });
+
   document.querySelectorAll(".filter-btn").forEach((button) => {
     button.addEventListener("click", () => setCategory(button));
   });
