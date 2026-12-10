@@ -1,0 +1,271 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta
+      name="description"
+      content="ARA's Style Clothing Shop — everyday essentials and timeless pieces for every style and everyone."
+    />
+    <title>ARA's Style Clothing Shop</title>
+    <link rel="stylesheet" href="css/main.css" />
+    <script type="module" src="js/app.js"></script>
+  </head>
+  <body>
+    <header class="site-header" id="site-header">
+      <a class="brand" href="#home" aria-label="ARA's Style Clothing Shop home">
+        <img src="assets/brand_logo.jpeg" alt="" class="brand__logo" />
+        <span>ARA's Style Clothing Shop</span>
+      </a>
+
+      <button
+        class="icon-button mobile-menu-toggle"
+        id="mobile-menu-toggle"
+        type="button"
+        aria-label="Open navigation"
+        aria-expanded="false"
+        aria-controls="primary-navigation"
+      >
+        <span class="menu-icon" aria-hidden="true"></span>
+      </button>
+
+      <nav class="primary-navigation" id="primary-navigation" aria-label="Main navigation">
+        <a class="nav-link is-current" href="#home">Home</a>
+        <a class="nav-link" href="#collection">Shop</a>
+        <a class="nav-link" href="#contact">Contact</a>
+      </nav>
+
+      <div class="header-actions">
+        <form class="search-form" id="search-form" role="search" hidden>
+          <label class="sr-only" for="product-search">Search products</label>
+          <input id="product-search" type="search" placeholder="Search styles" autocomplete="off" />
+        </form>
+        <button class="icon-button search-toggle" id="search-toggle" type="button" aria-label="Search products" aria-expanded="false">
+          <svg viewBox="0 0 24 24" aria-hidden="true">
+            <circle cx="10.8" cy="10.8" r="6.4"></circle>
+            <path d="m16 16 4.3 4.3"></path>
+          </svg>
+        </button>
+        <button class="bag-button" id="open-cart-btn" type="button" aria-label="Open shopping bag, 0 items">
+          <span>Bag</span>
+          <span class="bag-count" id="cart-count" aria-live="polite">0</span>
+        </button>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero" id="home" aria-label="Welcome to ARA's Style Clothing Shop">
+        <div class="hero-collage" aria-hidden="true">
+          <img src="assets/188ae5608fa44bc7598d0061dfc77b0f.jpg" alt="" fetchpriority="high" />
+          <img src="assets/18f968d2597efb55408c19c42e2a54e4.jpg" alt="" fetchpriority="high" />
+          <img src="assets/2a6af8d861d94899d5c4d33ce1271fc8.jpg" alt="" fetchpriority="high" />
+          <img src="assets/3b38f47cfd775998eba30bbad8e10156.jpg" alt="" fetchpriority="high" />
+          <img src="assets/047453313df6f4b203e8b9f7f3f3670a.jpg" alt="" />
+          <img src="assets/415f165301b7a57a8df643b26751f5af.jpg" alt="" />
+          <img src="assets/89c710df60c6fd22795445219cc5f806.jpg" alt="" />
+          <img src="assets/89cfb35df04c17ef891fa613e631b63a.jpg" alt="" />
+        </div>
+        <div class="hero-shade"></div>
+        <div class="hero-content">
+          <img
+            src="assets/brand_logo.jpeg"
+            class="hero-logo"
+            alt="ARA's Style — Everyday Style, Everyday You"
+          />
+          <p class="eyebrow eyebrow--light">THE EVERYDAY COLLECTION</p>
+          <h1>Style that speaks.</h1>
+          <p class="hero-copy">
+            Discover everyday essentials and timeless pieces made for every style and everyone.
+          </p>
+          <a class="text-link text-link--light" href="#collection">Explore the collection <span aria-hidden="true">↓</span></a>
+        </div>
+        <span class="hero-index" aria-hidden="true">ARA'S STYLE · EVERYDAY YOU</span>
+      </section>
+
+      <section class="featured section-wrap" aria-labelledby="featured-title">
+        <div class="section-heading">
+          <p class="eyebrow">CURATED FOR YOU</p>
+          <h2 id="featured-title">FEATURED COLLECTION</h2>
+          <p>Simple pieces. Endless possibilities</p>
+        </div>
+        <div class="featured-grid" id="featured-grid">
+          <article class="featured-card">
+            <button class="featured-card__image product-trigger" type="button" data-product-id="1" aria-label="View Textured Notch-Neck Knit details">
+              <img src="assets/188ae5608fa44bc7598d0061dfc77b0f.jpg" alt="Black textured notch-neck knit sweater" loading="lazy" />
+            </button>
+            <h3>TEXTURED KNIT</h3>
+            <button class="underlined-link product-trigger" type="button" data-product-id="1">AVAILABLE NOW</button>
+          </article>
+          <article class="featured-card">
+            <button class="featured-card__image product-trigger" type="button" data-product-id="2" aria-label="View Layered Waffle Long-Sleeve details">
+              <img src="assets/18f968d2597efb55408c19c42e2a54e4.jpg" alt="Black waffle-knit top layered over a white shirt" loading="lazy" />
+            </button>
+            <h3>LAYERED WAFFLE</h3>
+            <button class="underlined-link product-trigger" type="button" data-product-id="2">AVAILABLE NOW</button>
+          </article>
+          <article class="featured-card">
+            <button class="featured-card__image product-trigger" type="button" data-product-id="3" aria-label="View Contrast Layered Tee details">
+              <img src="assets/2a6af8d861d94899d5c4d33ce1271fc8.jpg" alt="Brown short-sleeve tee layered over a light long-sleeve top" loading="lazy" />
+            </button>
+            <h3>LAYERED TEE</h3>
+            <button class="underlined-link product-trigger" type="button" data-product-id="3">AVAILABLE NOW</button>
+          </article>
+          <article class="featured-card">
+            <button class="featured-card__image product-trigger" type="button" data-product-id="4" aria-label="View V-Neck Knit Sweater details">
+              <img src="assets/3b38f47cfd775998eba30bbad8e10156.jpg" alt="Navy V-neck knit sweater" loading="lazy" />
+            </button>
+            <h3>V-NECK KNIT</h3>
+            <button class="underlined-link product-trigger" type="button" data-product-id="4">AVAILABLE NOW</button>
+          </article>
+        </div>
+      </section>
+
+      <section class="philosophy" aria-labelledby="philosophy-title">
+        <div class="philosophy__image">
+          <img src="assets/db6213203bba35372c374467f33199a0.jpg" alt="Olive and black contrast raglan top" loading="lazy" />
+          <span class="image-note">EVERYDAY STYLE · EVERYDAY YOU</span>
+        </div>
+        <div class="philosophy__copy">
+          <p class="eyebrow">THE ARA'S PHILOSOPHY</p>
+          <h2 id="philosophy-title">Wear what feels like you</h2>
+          <p>
+            Fashion has no boundaries. Find your own style, express your personality,
+            and make every outfit your own.
+          </p>
+          <a class="text-link" href="#collection">SHOP THE COLLECTION <span aria-hidden="true">↗</span></a>
+        </div>
+      </section>
+
+      <section class="collection section-wrap" id="collection" aria-labelledby="collection-title">
+        <div class="collection-heading">
+          <div class="section-heading section-heading--left">
+            <p class="eyebrow">MADE FOR YOUR EVERYDAY</p>
+            <h2 id="collection-title">SHOP THE COLLECTION</h2>
+            <p>Find a piece that feels like you.</p>
+          </div>
+          <div class="filter-bar" role="group" aria-label="Filter products">
+            <button class="filter-btn is-active" type="button" data-category="all" aria-pressed="true">All pieces</button>
+            <button class="filter-btn" type="button" data-category="Knitwear" aria-pressed="false">Knitwear</button>
+            <button class="filter-btn" type="button" data-category="Layering" aria-pressed="false">Layering</button>
+            <button class="filter-btn" type="button" data-category="Everyday tops" aria-pressed="false">Everyday tops</button>
+            <button class="filter-btn" type="button" data-category="New arrivals" aria-pressed="false">New arrivals</button>
+          </div>
+        </div>
+        <p class="catalog-note">Sample prices for preview. Please confirm current availability before ordering.</p>
+        <div class="product-grid" id="product-grid" aria-live="polite">
+          <p class="loading-state">Loading the collection…</p>
+        </div>
+        <p class="empty-state" id="empty-state" hidden>No styles match your search. Try another term.</p>
+      </section>
+
+      <section class="about" id="contact" aria-labelledby="about-title">
+        <div class="about__copy">
+          <p class="eyebrow">GET TO KNOW US</p>
+          <h2 id="about-title">More than just clothes</h2>
+          <p>
+            Welcome to ARA's Style Clothing Shop! We believe fashion should be
+            comfortable, expressive and accessible to everyone. Our goal is to
+            bring together versatile pieces that fit different styles and personalities.
+          </p>
+          <p class="about__last">Because great style starts with being yourself.</p>
+          <a class="text-link" href="#home">BACK TO TOP <span aria-hidden="true">↑</span></a>
+        </div>
+        <div class="about__image">
+          <img src="assets/brand_logo.jpeg" alt="ARA's Style Clothing Shop brand mark" loading="lazy" />
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <a class="footer-brand" href="#home">
+        <img src="assets/brand_logo.jpeg" alt="" />
+        <span>ARA's Style Clothing Shop</span>
+      </a>
+      <p>© 2026 ARA's Style Clothing Shop. All rights reserved.</p>
+      <span class="footer-note">EVERYDAY STYLE · EVERYDAY YOU</span>
+    </footer>
+
+    <div class="drawer-backdrop" id="cart-backdrop" hidden></div>
+    <aside class="cart-drawer" id="cart-drawer" aria-hidden="true" aria-labelledby="cart-title" inert>
+      <div class="cart-drawer__header">
+        <div>
+          <p class="eyebrow">YOUR EDIT</p>
+          <h2 id="cart-title">Shopping Bag <span id="drawer-count">0</span></h2>
+        </div>
+        <button class="icon-button close-button" id="close-cart-btn" type="button" aria-label="Close shopping bag">×</button>
+      </div>
+      <div class="cart-drawer__body" id="cart-items-container"></div>
+      <div class="cart-drawer__footer" id="cart-footer">
+        <div class="summary-row">
+          <span>Shipping</span>
+          <span id="cart-shipping">—</span>
+        </div>
+        <div class="summary-row summary-row--total">
+          <span>Subtotal</span>
+          <span id="cart-subtotal">₱0</span>
+        </div>
+        <button class="button button--dark button--full" id="proceed-checkout-btn" type="button">Continue to checkout</button>
+        <p class="drawer-note">Sample checkout only — no payment is collected.</p>
+      </div>
+    </aside>
+
+    <div class="modal-backdrop" id="product-modal" hidden aria-hidden="true">
+      <section class="modal-dialog modal-dialog--product" role="dialog" aria-modal="true" aria-labelledby="pm-title" tabindex="-1">
+        <button class="icon-button close-button modal-close" id="close-product-modal-btn" type="button" aria-label="Close product details">×</button>
+        <div class="product-modal__grid">
+          <div class="product-modal__stage" id="pm-stage" title="Click image to zoom">
+            <img id="pm-image" src="" alt="" class="product-modal__img" />
+            <span class="product-modal__zoom-hint" id="pm-zoom-hint">Click image to zoom</span>
+          </div>
+          <div class="product-modal__details">
+            <p class="eyebrow" id="pm-category"></p>
+            <h2 id="pm-title"></h2>
+            <p class="product-modal__price" id="pm-price"></p>
+            <p class="product-modal__desc" id="pm-desc"></p>
+            <p class="product-modal__note">Sample listing. Please confirm sizing and availability with the shop.</p>
+            <button class="button button--dark button--full" id="pm-add-btn" type="button">Add to bag</button>
+          </div>
+        </div>
+      </section>
+    </div>
+
+    <div class="modal-backdrop" id="checkout-modal" hidden aria-hidden="true">
+      <section class="modal-dialog modal-dialog--checkout" role="dialog" aria-modal="true" aria-labelledby="checkout-title" tabindex="-1">
+        <button class="icon-button close-button modal-close" id="close-modal-btn" type="button" aria-label="Close checkout">×</button>
+        <div id="checkout-form-view">
+          <p class="eyebrow">SAMPLE CHECKOUT</p>
+          <h2 id="checkout-title">Your details</h2>
+          <p class="checkout-intro">This preview does not take payment or submit an order.</p>
+          <form id="checkout-form" class="checkout-form">
+            <label for="customer-name">Name</label>
+            <input id="customer-name" name="name" autocomplete="name" required />
+            <label for="customer-email">Email</label>
+            <input id="customer-email" name="email" type="email" autocomplete="email" required />
+            <label for="customer-city">Delivery address</label>
+            <textarea id="customer-city" name="address" rows="3" autocomplete="street-address" required></textarea>
+            <div class="checkout-totals">
+              <div class="summary-row"><span>Subtotal</span><span id="modal-subtotal">₱0</span></div>
+              <div class="summary-row"><span>Shipping</span><span id="modal-shipping">₱0</span></div>
+              <div class="summary-row summary-row--total"><span>Estimated total</span><span id="modal-total">₱0</span></div>
+            </div>
+            <button class="button button--dark button--full" id="pay-now-btn" type="submit">Review sample order</button>
+          </form>
+        </div>
+        <div id="checkout-receipt-view" hidden>
+          <p class="eyebrow">SAMPLE ORDER</p>
+          <h2>Thank you, <span id="receipt-customer"></span>.</h2>
+          <p class="checkout-intro">This is a local preview only. No order was submitted and no payment was collected.</p>
+          <div class="receipt-meta">
+            <span>REFERENCE</span><strong id="receipt-order-id"></strong>
+            <span>DATE</span><strong id="receipt-date"></strong>
+            <span>ESTIMATED TOTAL</span><strong id="receipt-amount"></strong>
+          </div>
+          <ul class="receipt-items" id="receipt-items-list"></ul>
+          <button class="button button--dark button--full" id="continue-shopping-btn" type="button">Continue browsing</button>
+        </div>
+      </section>
+    </div>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  </body>
+</html>
